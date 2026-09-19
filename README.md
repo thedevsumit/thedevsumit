@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&height=55&lines=SUMIT+KUMAR" alt="Sumit Kumar" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&height=55&lines=thedevsumit" alt="Sumit Kumar" />
 
 **`Full Stack Developer`** · **`Competitive Programmer`** · **`Systems & Networking`**
 
@@ -97,8 +97,7 @@ MERN platform for managing campus events and clubs, with Socket.IO for real-time
 
 **Focus areas**
 
-<img src="https://img.shields.io/badge/Dynamic_Programming-0B0F1A?style=flat-square&labelColor=0B0F1A&color=8B5CF6"/>
-<img src="https://img.shields.io/badge/Graphs-0B0F1A?style=flat-square&labelColor=0B0F1A&color=22D3EE"/>
+<img src="https://img.shields.io/badge/Dynamic_Programming-0B0F1A?style=flat-square&labelColor=0B0F1A&color=8B5CF6"/><img src="https://img.shields.io/badge/Graphs-0B0F1A?style=flat-square&labelColor=0B0F1A&color=22D3EE"/>
 <img src="https://img.shields.io/badge/Trees-0B0F1A?style=flat-square&labelColor=0B0F1A&color=8B5CF6"/>
 <img src="https://img.shields.io/badge/Binary_Search-0B0F1A?style=flat-square&labelColor=0B0F1A&color=22D3EE"/>
 <img src="https://img.shields.io/badge/Greedy-0B0F1A?style=flat-square&labelColor=0B0F1A&color=8B5CF6"/>
@@ -154,16 +153,10 @@ Not just a frontend developer — a fair amount of my time goes into the layer u
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=thedevsumit&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B0F1A&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thedevsumit&layout=compact&langs_count=8&hide_border=true&bg_color=0B0F1A&title_color=8B5CF6&text_color=C9D1D9"/>
-
-<br/><br/>
-
-<img height="160" src="https://streak-stats.demolab.com?user=thedevsumit&hide_border=true&background=0B0F1A&stroke=1F2937&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=6B7280&currStreakNum=C9D1D9&sideNums=C9D1D9"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thedevsumit&bg_color=0B0F1A&color=C9D1D9&line=8B5CF6&point=22D3EE&area=true&hide_border=true" width="95%"/>
+<img
+  src="https://github-readme-streak-stats.herokuapp.com/?user=thedevsumit&theme=dark&hide_border=true&background=0B0F1A&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=6B7280&currStreakNum=C9D1D9&sideNums=C9D1D9"
+  alt="GitHub Streak"
+/>
 
 </div>
 
@@ -202,7 +195,7 @@ Distributed systems
 
 ### Open to software engineering internships
 
-<a href="https://thedevsumit.codes/"><img src="https://img.shields.io/badge/thedevsumit.vercel.app-0B0F1A?style=for-the-badge&logo=vercel&logoColor=8B5CF6"/></a>
+<a href="https://thedevsumit.codes/"><img src="https://img.shields.io/badge/thedevsumit.codes-0B0F1A?style=for-the-badge&logo=vercel&logoColor=8B5CF6"/></a>
 <a href="https://github.com/thedevsumit"><img src="https://img.shields.io/badge/thedevsumit-0B0F1A?style=for-the-badge&logo=github&logoColor=8B5CF6"/></a>
 <a href="https://leetcode.com/u/thedevsumit/"><img src="https://img.shields.io/badge/thedevsumit-0B0F1A?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
 
