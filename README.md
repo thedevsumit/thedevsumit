@@ -29,7 +29,7 @@
 </div>
 
 ```console
-sumit@nitj:~$ whoami
+thedevsumit@thedevsumit:~$ whoami
 
   name        Sumit Kumar
   role        Full Stack Developer | Competitive Programmer
@@ -199,6 +199,6 @@ Distributed systems
 <a href="https://github.com/thedevsumit"><img src="https://img.shields.io/badge/thedevsumit-0B0F1A?style=for-the-badge&logo=github&logoColor=8B5CF6"/></a>
 <a href="https://leetcode.com/u/thedevsumit/"><img src="https://img.shields.io/badge/thedevsumit-0B0F1A?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
 
-<sub>`sumit@nitj:~$ exit`</sub>
+<sub>`thedevsumit@thedevsumit:~$ exit`</sub>
 
 </div>
