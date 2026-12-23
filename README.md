@@ -85,6 +85,14 @@ MERN platform for managing campus events and clubs, with Socket.IO for real-time
 
 ---
 
+### ▸ CPA-HS — Heterogeneous DAG Scheduling
+
+Research implementation of a critical-path-aware hybrid scheduler for heterogeneous distributed systems. Includes C++ implementations, benchmark suites, results, and the research manuscript.
+
+[View research repository](https://github.com/thedevsumit/Optimization-of-DAG-Scheduling-on-Heterogenous-Distributed-Systems)
+
+---
+
 ## `03` — Competitive Programming
 
 <div align="center">
